@@ -4,7 +4,7 @@ Master's student in Electronic Information, focused on computer vision, remote s
 
 ## Selected Work
 
-### VERVE — Evaluating Reliable Self-Improvement for Video Ordering Agents
+### [VERVE — Reliable Self-Improvement for Video Ordering Agents](https://github.com/qqccc/verve-agent-evaluation)
 - Building and auditing an agent workflow for video ordering.
 - Evaluating whether local review decisions improve end-to-end ranking outcomes.
 - Conducted local-serving CUDA Graph vs. eager experiments with predefined fallback criteria.
